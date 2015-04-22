@@ -1,4 +1,4 @@
-[https://travis-ci.org/amplejoe/domination.svg](https://travis-ci.org/amplejoe/domination)
+[![Travis CI](https://travis-ci.org/amplejoe/domination.svg)](https://travis-ci.org/amplejoe/domination)
 
 Willkommen am Domination Wiki!
 
