@@ -1,3 +1,5 @@
+[https://travis-ci.org/amplejoe/domination.svg](https://travis-ci.org/amplejoe/domination)
+
 Willkommen am Domination Wiki!
 
 Hier werden wir Dokumentation für unser Reengineering hinterlegen.
